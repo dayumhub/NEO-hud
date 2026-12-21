@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="15.808" height="13.576" viewBox="0 0 15.808 13.576">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_38" data-name="Rectangle 38" width="15.808" height="13.576" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="Group_19" data-name="Group 19" clip-path="url(#clip-path)">
+    <path id="Path_8" data-name="Path 8" d="M7.851,13.576c-.491-.517-.947-1.023-1.43-1.5C4.694,10.361,2.952,8.665,1.229,6.949A3.989,3.989,0,0,1,.534,2.087,3.644,3.644,0,0,1,3.886.01a3.878,3.878,0,0,1,2.185.8c.649.476,1.246,1.023,1.839,1.516.177-.154.4-.338.613-.537A6.03,6.03,0,0,1,11.566.051a3,3,0,0,1,1.917.278,4.117,4.117,0,0,1,1.106,6.628C12.442,9.1,10.274,11.214,8.114,13.34c-.058.057-.12.108-.264.236" transform="translate(0 0)" fill="#fff"/>
+  </g>
+</svg>

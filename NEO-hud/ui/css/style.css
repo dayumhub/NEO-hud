@@ -1,0 +1,230 @@
+@font-face {
+    font-family: 'Space Grotesk';
+    font-style: normal;
+    font-display: swap;
+    font-weight: 300;
+    src: url('../fonts/space-grotesk-300.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Space Grotesk';
+    font-style: normal;
+    font-display: swap;
+    font-weight: 400;
+    src: url('../fonts/space-grotesk-400.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Space Grotesk';
+    font-style: normal;
+    font-display: swap;
+    font-weight: 700;
+    src: url('../fonts/space-grotesk-700.woff2') format('woff2');
+}
+
+:root {
+    --hud-bg: rgba(0, 0, 0, 0.4);
+}
+
+body,
+.hud-fill,
+.hud-icon,
+.hud-grad,
+.hud-speedometer,
+.hud-animdisplay1,
+.hud-animdisplay2,
+#hud-seatbelt,
+.hud-speed-container,
+.hud-speed-slot {
+    transition: all ease 0.3s;
+}
+
+body {
+    overflow: hidden;
+}
+
+.hud-container {
+    width: 100vw;
+    height: 2vw;
+    position: absolute;
+    left: 1vw;
+    bottom: 1.42vw;
+    display: flex;
+    gap: 0.531vw;
+    flex-shrink: 0;
+}
+
+.hud-slot {
+    width: 1.823vw;
+    height: 1.823vw;
+    border-radius: 0.375vw;
+    background-color: var(--hud-bg);
+    overflow: hidden;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.hud-fill {
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    transition: 0.3s;
+    align-items: end;
+}
+
+.hud-grad {
+    width: 2vw;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.8) 0%, rgba(255, 255, 255, 0.2) 100%);
+    height: 2vw;
+    background-size: 4vw 4vw;
+    background-position-x: 3vw;
+}
+
+.hud-icon {
+    position: absolute;
+    width: 2vw;
+    height: 1.85vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hud-speedometer {
+    position: absolute;
+    left: 2.6vw;
+    bottom: 7vw;
+}
+
+#hud-gear {
+    position: absolute;
+    width: 1.563vw;
+    height: 2.865vw;
+    left: 15.313vw;
+    border-radius: 0.26vw;
+    border: 0.104vw solid #D4D4D4;
+    background-color: rgba(255, 255, 255, 0.8);
+}
+
+#hud-gear-type {
+    position: absolute;
+    top: 0.208vw;
+    left: 0.417vw;
+    text-align: center;
+    font-family: 'Space Grotesk';
+    font-style: normal;
+    font-display: swap;
+    font-weight: 300;
+    font-size: 1.198vw;
+    color: rgba(57, 57, 57, 1);
+}
+
+#hud-gear-img {
+    position: absolute;
+    top: 1.7vw;
+    left: 0.25vw;
+    width: 1.042vw;
+    height: 1vw;
+}
+
+#hud-speedo {
+    position: absolute;
+    left: 17.5vw;
+    top: 0.1vw;
+    position: absolute;
+    overflow: hidden;
+    width: 6.8vw;
+    height: 3.021vw;
+    text-align: center;
+    font-family: 'Space Grotesk';
+    font-style: normal;
+    font-display: swap;
+    font-weight: bold;
+    font-size: 2.813vw;
+    color: rgba(236, 236, 236, 0.8);
+    letter-spacing: 0.417vw;
+}
+
+#hud-fuel {
+    position: absolute;
+    left: 17.656vw;
+    height: 0.26vw;
+    width: 6.094vw;
+    background-color: rgba(236, 236, 236, 0.5);
+}
+
+#hud-fuel::after {
+    position: absolute;
+    content: "";
+    height: 0.26vw;
+    width: var(--fuel);
+    background-color: #ECECEC;
+    transition: width ease 0.5s;
+}
+
+.hud-animdisplay1 {
+    opacity: 0;
+}
+
+.hud-animdisplay2 {
+    opacity: 0;
+}
+
+@keyframes seatbelt {
+    0% {
+        opacity: 0;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}
+
+#hud-seatbelt {
+    position: absolute;
+    left: 15.313vw;
+    top: 2.469vw;
+    height: 1.563vw;
+    width: 1.563vw;
+    animation-name: seatbelt;
+    animation-duration: 1.5s;
+    animation-timing-function: ease;
+    animation-iteration-count: infinite;
+}
+
+.hud-speed-container {
+    position: absolute;
+    height: 0vw;
+    left: 17.656vw;
+    top: 2.469vw;
+    display: flex;
+    flex-shrink: 0;
+}
+
+.hud-speed-slot {
+    height: 1.563vw;
+    width: 0.26vw;
+    background-color: #ECECEC;
+    margin-right: 0.159vw;
+}
+
+.active {
+    background: radial-gradient(circle, rgba(30, 77, 250, 0.8) 0%, rgba(30, 77, 250, 0.2) 100%);
+    width: 2vw;
+    height: 2vw;
+    background-size: 4vw 4vw;
+    background-position-x: 3vw;
+}
+
+.alert {
+    background: radial-gradient(circle, rgba(255, 32, 32, 0.8) 0%, rgba(255, 32, 32, 0.2) 100%);
+    width: 2vw;
+    height: 2vw;
+    background-size: 4vw 4vw;
+    background-position-x: 3vw;
+}
